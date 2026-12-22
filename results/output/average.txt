@@ -1,0 +1,1 @@
+Valid readings: 6, skipped: 2, average moisture: 41.03%
